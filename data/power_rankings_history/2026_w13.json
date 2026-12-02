@@ -1,0 +1,5308 @@
+{
+ "meta": {
+  "league": "The League of Extraordinary Gentlemen",
+  "league_id": "1387967526775824384",
+  "season": "2026",
+  "week": 13,
+  "completed_weeks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "generated": "2026-12-02 08:15",
+  "settings": {
+   "lineup": [
+    "QB",
+    "RB",
+    "RB",
+    "WR",
+    "WR",
+    "TE",
+    "FLEX",
+    "SUPER_FLEX",
+    "K",
+    "DEF"
+   ],
+   "superflex": true,
+   "ppr": 1.0,
+   "teams": 10,
+   "median_game": true,
+   "waivers": "traditional/rolling",
+   "rookie_draft_rounds": 3,
+   "playoff_teams": 6,
+   "reg_season_end_week": 14
+  },
+  "weights": {
+   "overall": {
+    "win_now": 0.5,
+    "dynasty": 0.5
+   },
+   "win_now": {
+    "actual": 0.5,
+    "projected": 0.5
+   },
+   "actual_parts": {
+    "win_pct": 0.3333333333333333,
+    "pf": 0.3333333333333333,
+    "allplay": 0.3333333333333333
+   },
+   "projected_parts": {
+    "ros": 0.75,
+    "next": 0.25
+   }
+  },
+  "sources": {
+   "values": "FantasyCalc (superflex, 10 teams, PPR=1) https://api.fantasycalc.com/values/current?isDynasty=true&numQbs=2&numTeams=10&ppr=1",
+   "values_crosscheck": null,
+   "projections": "Sleeper weekly projections weeks 13-14, re-scored with league scoring_settings",
+   "pick_values": "FantasyCalc generic '<year> <round>' pick values"
+  },
+  "gaps": [],
+  "retro": false,
+  "retro_note": null
+ },
+ "teams": [
+  {
+   "rank": 1,
+   "prev_rank": 1,
+   "roster_id": 5,
+   "owner": "Jacob Maddox",
+   "team": "TheBelt-Less",
+   "display_name": "NoBeltNeeded",
+   "record": "19-4-1",
+   "w": 19,
+   "l": 4,
+   "ti": 1,
+   "pf": 2041.4999999999998,
+   "pa": 1752.55,
+   "max_pf": 2336.05,
+   "weekly": [
+    143.45,
+    153.35,
+    171.95,
+    147.9,
+    218.2,
+    158.65,
+    162.85,
+    169.6,
+    154.65,
+    207.6,
+    169.25,
+    184.05
+   ],
+   "ap_w": 83,
+   "ap_l": 24,
+   "win_pct": 0.8125,
+   "allplay_pct": 0.7731481481481481,
+   "proj_next": 146.13,
+   "proj_ros": 295.4,
+   "proj_ros_ppg": 147.7,
+   "proj_lineup": [
+    [
+     "QB",
+     "C.J. Stroud",
+     18.8
+    ],
+    [
+     "RB",
+     "Jahmyr Gibbs",
+     27.8
+    ],
+    [
+     "RB",
+     "Bucky Irving",
+     20.1
+    ],
+    [
+     "WR",
+     "Matthew Golden",
+     17.1
+    ],
+    [
+     "WR",
+     "Malik Nabers",
+     15.4
+    ],
+    [
+     "TE",
+     "Brenton Strange",
+     8.8
+    ],
+    [
+     "K",
+     "Spencer Shrader",
+     0
+    ],
+    [
+     "DEF",
+     "MIN",
+     8.8
+    ],
+    [
+     "FLEX",
+     "Bhayshul Tuten",
+     14.2
+    ],
+    [
+     "SUPER_FLEX",
+     "Dak Prescott",
+     15.2
+    ]
+   ],
+   "player_value": 63709,
+   "pick_value": 10521,
+   "dynasty_value": 74230,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 25.0,
+   "top_assets": [
+    [
+     "Jahmyr Gibbs",
+     "RB",
+     11056,
+     24.7
+    ],
+    [
+     "Malik Nabers",
+     "WR",
+     6686,
+     23.3
+    ],
+    [
+     "C.J. Stroud",
+     "QB",
+     5129,
+     25.2
+    ],
+    [
+     "Bucky Irving",
+     "RB",
+     5000,
+     24.3
+    ],
+    [
+     "Matthew Golden",
+     "WR",
+     4618,
+     23.3
+    ]
+   ],
+   "injuries": [
+    [
+     "Colston Loveland",
+     "Out"
+    ]
+   ],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 5,
+     "from_owner": "Jacob Maddox",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 5,
+     "from_owner": "Jacob Maddox",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 5,
+     "from_owner": "Jacob Maddox",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 5,
+     "from_owner": "Jacob Maddox",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 5,
+     "from_owner": "Jacob Maddox",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 5,
+     "from_owner": "Jacob Maddox",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Mike Hemstreet"
+     ],
+     "got": [
+      "Malik Willis"
+     ],
+     "gave": [
+      "DK Metcalf"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Tre Tucker"
+     ],
+     "add_skill": [
+      "Tre Tucker"
+     ],
+     "drop": [
+      "Shedeur Sanders"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "commissioner",
+     "add": [
+      "Shedeur Sanders"
+     ],
+     "add_skill": [
+      "Shedeur Sanders"
+     ],
+     "drop": []
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Shedeur Sanders"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "commissioner",
+     "add": [
+      "Shedeur Sanders"
+     ],
+     "add_skill": [
+      "Shedeur Sanders"
+     ],
+     "drop": []
+    },
+    {
+     "week": 5,
+     "type": "commissioner",
+     "add": [
+      "Brian Lewerke"
+     ],
+     "add_skill": [
+      "Brian Lewerke"
+     ],
+     "drop": []
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Shedeur Sanders"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Brian Lewerke"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "commissioner",
+     "add": [
+      "Shedeur Sanders"
+     ],
+     "add_skill": [
+      "Shedeur Sanders"
+     ],
+     "drop": []
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Shedeur Sanders"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "commissioner",
+     "add": [
+      "Shedeur Sanders"
+     ],
+     "add_skill": [
+      "Shedeur Sanders"
+     ],
+     "drop": []
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Shedeur Sanders"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "commissioner",
+     "add": [
+      "Shedeur Sanders"
+     ],
+     "add_skill": [
+      "Shedeur Sanders"
+     ],
+     "drop": []
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Shedeur Sanders"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "NO"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Isaac TeSlaa"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "Jaylin Noel"
+     ],
+     "add_skill": [
+      "Jaylin Noel"
+     ],
+     "drop": [
+      "NO"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "commissioner",
+     "add": [
+      "Shedeur Sanders"
+     ],
+     "add_skill": [
+      "Shedeur Sanders"
+     ],
+     "drop": []
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Shedeur Sanders"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "waiver",
+     "add": [
+      "Jake Bates"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Spencer Shrader"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Jake Bates"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "PIT"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Tyler Loop"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": 1.868,
+   "proj_z": 0.856,
+   "winnow_z": 1.362,
+   "dynasty_z": 1.287,
+   "overall_z": 1.324,
+   "seed": 1,
+   "manager_id": "jacob-maddox",
+   "winnow_rank": 1,
+   "dynasty_rank": 2,
+   "pf_rank": 1,
+   "proj_rank": 3,
+   "status": "Contender",
+   "blurb": "Top of both halves of the formula: Win-Now #1 and Dynasty #2. The 19-4-1 record comes with the #1 points total and a 83-24 all-play mark; the rest-of-season projection ranks #3. Jahmyr Gibbs, Malik Nabers and C.J. Stroud lead the roster value; it's one of the two youngest cores in the league by value. Colston Loveland is out or on IR, which drags the projection.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 2,
+   "prev_rank": 3,
+   "roster_id": 10,
+   "owner": "Brian Mulvihill",
+   "team": "Wubba Lubba Dub Ws",
+   "display_name": "SukmyDitkasbro",
+   "record": "16-8",
+   "w": 16,
+   "l": 8,
+   "ti": 0,
+   "pf": 1694.35,
+   "pa": 1510.25,
+   "max_pf": 1981.25,
+   "weekly": [
+    147.7,
+    165.85,
+    154.4,
+    138.8,
+    137.75,
+    158.2,
+    145.55,
+    119.45,
+    143.85,
+    131.3,
+    92.85,
+    158.65
+   ],
+   "ap_w": 48,
+   "ap_l": 60,
+   "win_pct": 0.6666666666666666,
+   "allplay_pct": 0.4444444444444444,
+   "proj_next": 155.8,
+   "proj_ros": 312.8,
+   "proj_ros_ppg": 156.4,
+   "proj_lineup": [
+    [
+     "QB",
+     "Caleb Williams",
+     18.2
+    ],
+    [
+     "RB",
+     "Kenneth Walker III",
+     17.4
+    ],
+    [
+     "RB",
+     "Jaylen Warren",
+     13.2
+    ],
+    [
+     "WR",
+     "Jaxon Smith-Njigba",
+     27.9
+    ],
+    [
+     "WR",
+     "Drake London",
+     18.6
+    ],
+    [
+     "TE",
+     "Sam LaPorta",
+     13.0
+    ],
+    [
+     "K",
+     "Cairo Santos",
+     6.0
+    ],
+    [
+     "DEF",
+     "DEN",
+     15.4
+    ],
+    [
+     "FLEX",
+     "Quinshon Judkins",
+     11.7
+    ],
+    [
+     "SUPER_FLEX",
+     "Bryce Young",
+     14.2
+    ]
+   ],
+   "player_value": 56616,
+   "pick_value": 11990,
+   "dynasty_value": 68606,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 25.6,
+   "top_assets": [
+    [
+     "Jaxon Smith-Njigba",
+     "WR",
+     10619,
+     24.8
+    ],
+    [
+     "Caleb Williams",
+     "QB",
+     7330,
+     25.0
+    ],
+    [
+     "Kenneth Walker III",
+     "RB",
+     6046,
+     26.1
+    ],
+    [
+     "Drake London",
+     "WR",
+     4862,
+     25.4
+    ],
+    [
+     "Bryce Young",
+     "QB",
+     3391,
+     25.4
+    ]
+   ],
+   "injuries": [],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 10,
+     "from_owner": "Brian Mulvihill",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 10,
+     "from_owner": "Brian Mulvihill",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 10,
+     "from_owner": "Brian Mulvihill",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 10,
+     "from_owner": "Brian Mulvihill",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 3,
+     "from_owner": "Drew Hartman",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 10,
+     "from_owner": "Brian Mulvihill",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 10,
+     "from_owner": "Brian Mulvihill",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "Zavion Thomas"
+     ],
+     "gave": [
+      "Tony Pollard",
+      "Rashid Shaheed"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "Terry McLaurin"
+     ],
+     "gave": [
+      "2027 R2 (Brian's)"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Cairo Santos"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Spencer Shrader"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Tyrone Tracy Jr."
+     ]
+    },
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "Cairo Santos"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Spencer Shrader"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "Deshaun Watson"
+     ],
+     "add_skill": [
+      "Deshaun Watson"
+     ],
+     "drop": [
+      "Baker Mayfield"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "Brian Robinson Jr."
+     ],
+     "add_skill": [
+      "Brian Robinson Jr."
+     ],
+     "drop": []
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Rachaad White"
+     ],
+     "add_skill": [
+      "Rachaad White"
+     ],
+     "drop": []
+    },
+    {
+     "week": 6,
+     "type": "waiver",
+     "add": [
+      "Michael Mayer"
+     ],
+     "add_skill": [
+      "Michael Mayer"
+     ],
+     "drop": [
+      "Mark Andrews"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Tank Bigsby"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "GB"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Michael Mayer"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Jake Bates"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Brian Robinson Jr."
+     ]
+    },
+    {
+     "week": 10,
+     "type": "free_agent",
+     "add": [
+      "Carson Beck"
+     ],
+     "add_skill": [
+      "Carson Beck"
+     ],
+     "drop": []
+    },
+    {
+     "week": 10,
+     "type": "free_agent",
+     "add": [
+      "Darren Waller"
+     ],
+     "add_skill": [
+      "Darren Waller"
+     ],
+     "drop": []
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "Deebo Samuel Sr."
+     ],
+     "add_skill": [
+      "Deebo Samuel Sr."
+     ],
+     "drop": [
+      "GB"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "Xavier Hutchinson"
+     ],
+     "add_skill": [
+      "Xavier Hutchinson"
+     ],
+     "drop": [
+      "Jake Bates"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "Sam LaPorta",
+      "2027 R2 (Brian's)",
+      "2028 R2 (Drew's)"
+     ],
+     "gave": [
+      "Rome Odunze"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [
+      "Kenny Gainwell"
+     ],
+     "add_skill": [
+      "Kenny Gainwell"
+     ],
+     "drop": [
+      "Darren Waller"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Rachaad White"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Xavier Hutchinson"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": 0.052,
+   "proj_z": 1.708,
+   "winnow_z": 0.88,
+   "dynasty_z": 0.558,
+   "overall_z": 0.719,
+   "seed": 2,
+   "manager_id": "brian-mulvihill",
+   "winnow_rank": 2,
+   "dynasty_rank": 4,
+   "pf_rank": 8,
+   "proj_rank": 1,
+   "status": "Contender",
+   "blurb": "Win-Now #2 and Dynasty #4 land this team right about here. The 16-8 record comes with the #8 points total and a 48-60 all-play mark, so the record flatters it; the rest-of-season projection ranks #1, the best in the league. Jaxon Smith-Njigba, Caleb Williams and Kenneth Walker III lead the roster value. The Week 11 trade for Sam LaPorta, 2027 R2 (Brian's) and 2028 R2 (Drew's) is already priced in.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 3,
+   "prev_rank": 2,
+   "roster_id": 1,
+   "owner": "Ryan Nussdorfer",
+   "team": "THE Dictator",
+   "display_name": "Nussy96",
+   "record": "11-13",
+   "w": 11,
+   "l": 13,
+   "ti": 0,
+   "pf": 1835.95,
+   "pa": 1746.35,
+   "max_pf": 2085.3,
+   "weekly": [
+    124.95,
+    173.25,
+    202.3,
+    144.9,
+    152.8,
+    125.7,
+    137.35,
+    194.75,
+    185.25,
+    122.8,
+    134.65,
+    137.25
+   ],
+   "ap_w": 59,
+   "ap_l": 49,
+   "win_pct": 0.4583333333333333,
+   "allplay_pct": 0.5462962962962963,
+   "proj_next": 127.42,
+   "proj_ros": 269.24,
+   "proj_ros_ppg": 134.62,
+   "proj_lineup": [
+    [
+     "QB",
+     "Jordan Love",
+     20.7
+    ],
+    [
+     "RB",
+     "Blake Corum",
+     14.0
+    ],
+    [
+     "RB",
+     "Kyren Williams",
+     12.4
+    ],
+    [
+     "WR",
+     "Ja'Marr Chase",
+     17.9
+    ],
+    [
+     "WR",
+     "Chris Olave",
+     14.0
+    ],
+    [
+     "TE",
+     "Sam Roush",
+     7.3
+    ],
+    [
+     "K",
+     "Tyler Bass",
+     6.8
+    ],
+    [
+     "DEF",
+     "SF",
+     8.0
+    ],
+    [
+     "FLEX",
+     "Josh Cameron",
+     9.2
+    ],
+    [
+     "SUPER_FLEX",
+     "Bo Nix",
+     17.1
+    ]
+   ],
+   "player_value": 62830,
+   "pick_value": 12209,
+   "dynasty_value": 75039,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 25.8,
+   "top_assets": [
+    [
+     "Ja'Marr Chase",
+     "WR",
+     8659,
+     26.8
+    ],
+    [
+     "Brock Bowers",
+     "TE",
+     7362,
+     24.0
+    ],
+    [
+     "Jordan Love",
+     "QB",
+     5133,
+     28.1
+    ],
+    [
+     "Jeremiyah Love",
+     "RB",
+     4965,
+     21.5
+    ],
+    [
+     "Chris Olave",
+     "WR",
+     4536,
+     26.4
+    ]
+   ],
+   "injuries": [
+    [
+     "Brock Bowers",
+     "Out"
+    ],
+    [
+     "Jeremiyah Love",
+     "IR"
+    ],
+    [
+     "Tyler Shough",
+     "Out"
+    ]
+   ],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 1,
+     "from_owner": "Ryan Nussdorfer",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 1,
+     "from_owner": "Ryan Nussdorfer",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 7,
+     "from_owner": "Taylor Alvarado",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 1,
+     "from_owner": "Ryan Nussdorfer",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 1,
+     "from_owner": "Ryan Nussdorfer",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 1,
+     "from_owner": "Ryan Nussdorfer",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 1,
+     "from_owner": "Ryan Nussdorfer",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Rachaad White"
+     ],
+     "add_skill": [
+      "Rachaad White"
+     ],
+     "drop": [
+      "Carson Beck"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "Marvin Harrison Jr.",
+      "Dylan Sampson"
+     ],
+     "gave": [
+      "Nicholas Singleton",
+      "Denzel Boston"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Keenan Allen"
+     ],
+     "add_skill": [
+      "Keenan Allen"
+     ],
+     "drop": [
+      "T.J. Hockenson"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Stefon Diggs"
+     ],
+     "add_skill": [
+      "Stefon Diggs"
+     ],
+     "drop": [
+      "Keenan Allen"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Michael Mayer"
+     ],
+     "add_skill": [
+      "Michael Mayer"
+     ],
+     "drop": [
+      "Dylan Sampson"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Terrance Ferguson"
+     ],
+     "add_skill": [
+      "Terrance Ferguson"
+     ],
+     "drop": [
+      "Michael Mayer"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Juwan Johnson"
+     ],
+     "add_skill": [
+      "Juwan Johnson"
+     ],
+     "drop": [
+      "Terrance Ferguson"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "Deebo Samuel Sr."
+     ],
+     "add_skill": [
+      "Deebo Samuel Sr."
+     ],
+     "drop": [
+      "MarShawn Lloyd"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "Drew Lock"
+     ],
+     "add_skill": [
+      "Drew Lock"
+     ],
+     "drop": [
+      "Jayden Reed"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "Emanuel Wilson"
+     ],
+     "add_skill": [
+      "Emanuel Wilson"
+     ],
+     "drop": [
+      "Rachaad White"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "Terrance Ferguson"
+     ],
+     "add_skill": [
+      "Terrance Ferguson"
+     ],
+     "drop": [
+      "Juwan Johnson"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "PIT"
+     ],
+     "add_skill": [],
+     "drop": [
+      "PHI"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "Chase McLaughlin"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Jason Myers"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "Braelon Allen"
+     ],
+     "add_skill": [
+      "Braelon Allen"
+     ],
+     "drop": [
+      "Drew Lock"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "Mike Gesicki"
+     ],
+     "add_skill": [
+      "Mike Gesicki"
+     ],
+     "drop": []
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "Ryan Fitzgerald"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Chase McLaughlin"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Ka'imi Fairbairn"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Ryan Fitzgerald"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Cam Ward"
+     ],
+     "add_skill": [
+      "Cam Ward"
+     ],
+     "drop": [
+      "Mike Gesicki"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "LAR"
+     ],
+     "add_skill": [],
+     "drop": [
+      "PIT"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Pat Freiermuth"
+     ],
+     "add_skill": [
+      "Pat Freiermuth"
+     ],
+     "drop": [
+      "Deebo Samuel Sr."
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Darius Cooper"
+     ],
+     "add_skill": [
+      "Darius Cooper"
+     ],
+     "drop": [
+      "Stefon Diggs"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "waiver",
+     "add": [
+      "Stefon Diggs"
+     ],
+     "add_skill": [
+      "Stefon Diggs"
+     ],
+     "drop": [
+      "Darius Cooper"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "Tank Dell"
+     ],
+     "add_skill": [
+      "Tank Dell"
+     ],
+     "drop": [
+      "Stefon Diggs"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "DAL"
+     ],
+     "add_skill": [],
+     "drop": [
+      "LAR"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "waiver",
+     "add": [
+      "J.J. McCarthy"
+     ],
+     "add_skill": [
+      "J.J. McCarthy"
+     ],
+     "drop": [
+      "Tank Dell"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "Ryan Flournoy"
+     ],
+     "add_skill": [
+      "Ryan Flournoy"
+     ],
+     "drop": [
+      "J.J. McCarthy"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "Tyler Bass"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Cam Ward"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "WAS"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 8,
+     "type": "waiver",
+     "add": [
+      "Spencer Shrader"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Ka'imi Fairbairn"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "waiver",
+     "add": [
+      "Hunter Henry"
+     ],
+     "add_skill": [
+      "Hunter Henry"
+     ],
+     "drop": [
+      "Spencer Shrader"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "waiver",
+     "add": [
+      "Adonai Mitchell"
+     ],
+     "add_skill": [
+      "Adonai Mitchell"
+     ],
+     "drop": [
+      "Ryan Flournoy"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Cam Ward"
+     ],
+     "add_skill": [
+      "Cam Ward"
+     ],
+     "drop": [
+      "WAS"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "SF"
+     ],
+     "add_skill": [],
+     "drop": [
+      "DAL"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "trade",
+     "with": [
+      "Drew Hartman",
+      "Taylor Alvarado"
+     ],
+     "got": [
+      "Derrick Henry",
+      "2027 R2 (Taylor's)"
+     ],
+     "gave": [
+      "Adonai Mitchell"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Brandon Aiyuk"
+     ],
+     "add_skill": [
+      "Brandon Aiyuk"
+     ],
+     "drop": [
+      "Pat Freiermuth"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Drew Lock"
+     ],
+     "add_skill": [
+      "Drew Lock"
+     ],
+     "drop": [
+      "Cam Ward"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Chris Rodriguez Jr."
+     ],
+     "add_skill": [
+      "Chris Rodriguez Jr."
+     ],
+     "drop": [
+      "Emanuel Wilson"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "TreVeyon Henderson"
+     ],
+     "add_skill": [
+      "TreVeyon Henderson"
+     ],
+     "drop": [
+      "Brandon Aiyuk"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Devin Singletary"
+     ],
+     "add_skill": [
+      "Devin Singletary"
+     ],
+     "drop": [
+      "Hunter Henry"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Ryan Flournoy"
+     ],
+     "add_skill": [
+      "Ryan Flournoy"
+     ],
+     "drop": [
+      "Drew Lock"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [
+      "Chig Okonkwo"
+     ],
+     "add_skill": [
+      "Chig Okonkwo"
+     ],
+     "drop": [
+      "Devin Singletary"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [
+      "Justice Hill"
+     ],
+     "add_skill": [
+      "Justice Hill"
+     ],
+     "drop": [
+      "Chig Okonkwo"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [
+      "Evan Engram"
+     ],
+     "add_skill": [
+      "Evan Engram"
+     ],
+     "drop": [
+      "Chris Rodriguez Jr."
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "Josh Cameron"
+     ],
+     "add_skill": [
+      "Josh Cameron"
+     ],
+     "drop": [
+      "Ryan Flournoy"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "Sam Roush"
+     ],
+     "add_skill": [
+      "Sam Roush"
+     ],
+     "drop": [
+      "Evan Engram"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": 0.222,
+   "proj_z": -0.534,
+   "winnow_z": -0.156,
+   "dynasty_z": 1.391,
+   "overall_z": 0.618,
+   "seed": 7,
+   "manager_id": "ryan-nussdorfer",
+   "winnow_rank": 7,
+   "dynasty_rank": 1,
+   "pf_rank": 3,
+   "proj_rank": 7,
+   "status": "Middle",
+   "blurb": "The roster carries this ranking: Dynasty #1, built on Ja'Marr Chase, Brock Bowers and Jordan Love, outweighs a Win-Now rank of only #7. The 11-13 record comes with the #3 points total and a 59-49 all-play mark; the rest-of-season projection ranks #7. Injuries are the story: Brock Bowers, Jeremiyah Love and Tyler Shough are all out or on IR, which drags the projection.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 4,
+   "prev_rank": 6,
+   "roster_id": 4,
+   "owner": "Kyle Llano",
+   "team": "Gronk Nation",
+   "display_name": "GronkNation4Life",
+   "record": "12-12",
+   "w": 12,
+   "l": 12,
+   "ti": 0,
+   "pf": 1760.1,
+   "pa": 1817.05,
+   "max_pf": 2086.45,
+   "weekly": [
+    128.4,
+    182.1,
+    146.7,
+    147.95,
+    129.6,
+    135.3,
+    166.45,
+    153.45,
+    109.8,
+    138.85,
+    134.95,
+    186.55
+   ],
+   "ap_w": 58,
+   "ap_l": 50,
+   "win_pct": 0.5,
+   "allplay_pct": 0.5370370370370371,
+   "proj_next": 148.63,
+   "proj_ros": 300.4,
+   "proj_ros_ppg": 150.2,
+   "proj_lineup": [
+    [
+     "QB",
+     "Sam Darnold",
+     20.2
+    ],
+    [
+     "RB",
+     "D'Andre Swift",
+     15.4
+    ],
+    [
+     "RB",
+     "Rhamondre Stevenson",
+     13.9
+    ],
+    [
+     "WR",
+     "Amon-Ra St. Brown",
+     21.4
+    ],
+    [
+     "WR",
+     "Tee Higgins",
+     14.7
+    ],
+    [
+     "TE",
+     "George Kittle",
+     13.5
+    ],
+    [
+     "K",
+     "Evan McPherson",
+     6.9
+    ],
+    [
+     "DEF",
+     "CIN",
+     8.3
+    ],
+    [
+     "FLEX",
+     "Rashee Rice",
+     13.9
+    ],
+    [
+     "SUPER_FLEX",
+     "Jared Goff",
+     20.2
+    ]
+   ],
+   "player_value": 51830,
+   "pick_value": 10521,
+   "dynasty_value": 62351,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 27.9,
+   "top_assets": [
+    [
+     "Amon-Ra St. Brown",
+     "WR",
+     7437,
+     27.1
+    ],
+    [
+     "Jonathan Taylor",
+     "RB",
+     4332,
+     27.9
+    ],
+    [
+     "Tee Higgins",
+     "WR",
+     4184,
+     27.9
+    ],
+    [
+     "De'Von Achane",
+     "RB",
+     3846,
+     25.1
+    ],
+    [
+     "Jared Goff",
+     "QB",
+     3758,
+     32.1
+    ]
+   ],
+   "injuries": [
+    [
+     "De'Von Achane",
+     "IR"
+    ]
+   ],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 4,
+     "from_owner": "Kyle Llano",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 4,
+     "from_owner": "Kyle Llano",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 4,
+     "from_owner": "Kyle Llano",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 4,
+     "from_owner": "Kyle Llano",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 4,
+     "from_owner": "Kyle Llano",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 4,
+     "from_owner": "Kyle Llano",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "J.J. McCarthy"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "KC"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Juwan Johnson"
+     ],
+     "add_skill": [
+      "Juwan Johnson"
+     ],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Juwan Johnson"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "Juwan Johnson"
+     ],
+     "add_skill": [
+      "Juwan Johnson"
+     ],
+     "drop": []
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "NE"
+     ],
+     "add_skill": [],
+     "drop": [
+      "KC"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Khalil Shakir"
+     ],
+     "add_skill": [
+      "Khalil Shakir"
+     ],
+     "drop": [
+      "BAL"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "waiver",
+     "add": [
+      "CLE"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Courtland Sutton"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Corey Kiner"
+     ],
+     "add_skill": [
+      "Corey Kiner"
+     ],
+     "drop": [
+      "NE"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "CAR"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Juwan Johnson"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "Cam Ward"
+     ],
+     "add_skill": [
+      "Cam Ward"
+     ],
+     "drop": [
+      "Corey Kiner"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "NYG"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CAR"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "CIN"
+     ],
+     "add_skill": [],
+     "drop": [
+      "NYG"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": 0.109,
+   "proj_z": 1.093,
+   "winnow_z": 0.601,
+   "dynasty_z": -0.252,
+   "overall_z": 0.175,
+   "seed": 5,
+   "manager_id": "kyle-llano",
+   "winnow_rank": 3,
+   "dynasty_rank": 6,
+   "pf_rank": 6,
+   "proj_rank": 2,
+   "status": "Contender",
+   "blurb": "This is a win-now ranking: Win-Now #3 is propping up a Dynasty value that ranks only #6. The 12-12 record comes with the #6 points total and a 58-50 all-play mark; the rest-of-season projection ranks #2. Amon-Ra St. Brown, Jonathan Taylor and Tee Higgins lead the roster value; it's one of the two oldest cores in the league by value. De'Von Achane is out or on IR, which drags the projection.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 5,
+   "prev_rank": 4,
+   "roster_id": 9,
+   "owner": "Bradley Kochheiser",
+   "team": "The Implication",
+   "display_name": "BJK96",
+   "record": "11-12-1",
+   "w": 11,
+   "l": 12,
+   "ti": 1,
+   "pf": 1796.4,
+   "pa": 1997.5,
+   "max_pf": 1990.05,
+   "weekly": [
+    153.1,
+    185.95,
+    117.9,
+    147.9,
+    147.5,
+    139.05,
+    127.35,
+    130.8,
+    140.9,
+    213.1,
+    178.7,
+    114.15
+   ],
+   "ap_w": 59,
+   "ap_l": 48,
+   "win_pct": 0.4791666666666667,
+   "allplay_pct": 0.5509259259259259,
+   "proj_next": 129.02,
+   "proj_ros": 245.55,
+   "proj_ros_ppg": 122.775,
+   "proj_lineup": [
+    [
+     "QB",
+     "Josh Allen",
+     21.4
+    ],
+    [
+     "RB",
+     "Jadarian Price",
+     8.8
+    ],
+    [
+     "RB",
+     "Dylan Sampson",
+     8.5
+    ],
+    [
+     "WR",
+     "CeeDee Lamb",
+     18.1
+    ],
+    [
+     "WR",
+     "Jaylen Waddle",
+     11.8
+    ],
+    [
+     "TE",
+     "Trey McBride",
+     16.0
+    ],
+    [
+     "K",
+     "Will Reichard",
+     7.5
+    ],
+    [
+     "DEF",
+     "TB",
+     8.8
+    ],
+    [
+     "FLEX",
+     "Emeka Egbuka",
+     10.2
+    ],
+    [
+     "SUPER_FLEX",
+     "Patrick Mahomes",
+     18.1
+    ]
+   ],
+   "player_value": 59133,
+   "pick_value": 10521,
+   "dynasty_value": 69654,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 26.8,
+   "top_assets": [
+    [
+     "Josh Allen",
+     "QB",
+     9634,
+     30.5
+    ],
+    [
+     "CeeDee Lamb",
+     "WR",
+     7065,
+     27.7
+    ],
+    [
+     "Trey McBride",
+     "TE",
+     6356,
+     27.0
+    ],
+    [
+     "Patrick Mahomes",
+     "QB",
+     5561,
+     31.2
+    ],
+    [
+     "Parker Washington",
+     "WR",
+     4212,
+     24.7
+    ]
+   ],
+   "injuries": [],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 9,
+     "from_owner": "Bradley Kochheiser",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 9,
+     "from_owner": "Bradley Kochheiser",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 9,
+     "from_owner": "Bradley Kochheiser",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 9,
+     "from_owner": "Bradley Kochheiser",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 9,
+     "from_owner": "Bradley Kochheiser",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 9,
+     "from_owner": "Bradley Kochheiser",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "LAC"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 2,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Elijah Sarratt"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "NO"
+     ],
+     "add_skill": [],
+     "drop": [
+      "LAC"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "Devaughn Vele"
+     ],
+     "add_skill": [
+      "Devaughn Vele"
+     ],
+     "drop": []
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "Alvin Kamara"
+     ],
+     "add_skill": [
+      "Alvin Kamara"
+     ],
+     "drop": [
+      "Khalil Shakir"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "Jacoby Brissett"
+     ],
+     "add_skill": [
+      "Jacoby Brissett"
+     ],
+     "drop": [
+      "Adam Randall"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "CIN"
+     ],
+     "add_skill": [],
+     "drop": [
+      "NO"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "Jake Bates"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Chris Boswell"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "Nick Folk"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Jake Bates"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "Dameon Pierce"
+     ],
+     "add_skill": [
+      "Dameon Pierce"
+     ],
+     "drop": [
+      "Jacoby Brissett"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "KC"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CIN"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "waiver",
+     "add": [
+      "Will Reichard"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Nick Folk"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "Dylan Sampson"
+     ],
+     "add_skill": [
+      "Dylan Sampson"
+     ],
+     "drop": [
+      "Dameon Pierce"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "Samaje Perine"
+     ],
+     "add_skill": [
+      "Samaje Perine"
+     ],
+     "drop": []
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Kendre Miller"
+     ],
+     "add_skill": [
+      "Kendre Miller"
+     ],
+     "drop": [
+      "Samaje Perine"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Audric Estime"
+     ],
+     "add_skill": [
+      "Audric Estime"
+     ],
+     "drop": [
+      "Kendre Miller"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Alvin Kamara"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "waiver",
+     "add": [
+      "TB"
+     ],
+     "add_skill": [],
+     "drop": [
+      "KC"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "waiver",
+     "add": [
+      "Chris Rodriguez Jr."
+     ],
+     "add_skill": [
+      "Chris Rodriguez Jr."
+     ],
+     "drop": [
+      "Audric Estime"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": 0.183,
+   "proj_z": -1.308,
+   "winnow_z": -0.562,
+   "dynasty_z": 0.694,
+   "overall_z": 0.066,
+   "seed": 6,
+   "manager_id": "bradley-kochheiser",
+   "winnow_rank": 8,
+   "dynasty_rank": 3,
+   "pf_rank": 5,
+   "proj_rank": 10,
+   "status": "Middle",
+   "blurb": "The roster carries this ranking: Dynasty #3, built on Josh Allen, CeeDee Lamb and Trey McBride, outweighs a Win-Now rank of only #8. The 11-12-1 record comes with the #5 points total and a 59-48 all-play mark; the rest-of-season projection ranks #10, near the bottom.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 6,
+   "prev_rank": 5,
+   "roster_id": 2,
+   "owner": "Nicholas Kasik",
+   "team": "Bed, Bath, and Bijan",
+   "display_name": "BaldyBy22",
+   "record": "15-9",
+   "w": 15,
+   "l": 9,
+   "ti": 0,
+   "pf": 1839.0999999999997,
+   "pa": 1567.05,
+   "max_pf": 2036.45,
+   "weekly": [
+    177.65,
+    85.55,
+    145.9,
+    214.75,
+    141.75,
+    90.05,
+    159.15,
+    131.95,
+    186.6,
+    162.85,
+    150.6,
+    192.3
+   ],
+   "ap_w": 62,
+   "ap_l": 46,
+   "win_pct": 0.625,
+   "allplay_pct": 0.5740740740740741,
+   "proj_next": 141.1,
+   "proj_ros": 291.15,
+   "proj_ros_ppg": 145.575,
+   "proj_lineup": [
+    [
+     "QB",
+     "Joe Burrow",
+     20.9
+    ],
+    [
+     "RB",
+     "Bijan Robinson",
+     21.3
+    ],
+    [
+     "RB",
+     "Javonte Williams",
+     13.9
+    ],
+    [
+     "WR",
+     "Christian Watson",
+     17.2
+    ],
+    [
+     "WR",
+     "Nico Collins",
+     15.3
+    ],
+    [
+     "TE",
+     "AJ Barner",
+     8.7
+    ],
+    [
+     "K",
+     "Drew Stevens",
+     7.3
+    ],
+    [
+     "DEF",
+     "SEA",
+     6.6
+    ],
+    [
+     "FLEX",
+     "Aaron Jones Sr.",
+     11.6
+    ],
+    [
+     "SUPER_FLEX",
+     "Trevor Lawrence",
+     18.3
+    ]
+   ],
+   "player_value": 53773,
+   "pick_value": 4180,
+   "dynasty_value": 57953,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 27.1,
+   "top_assets": [
+    [
+     "Bijan Robinson",
+     "RB",
+     9004,
+     24.8
+    ],
+    [
+     "Joe Burrow",
+     "QB",
+     7920,
+     30.0
+    ],
+    [
+     "Trevor Lawrence",
+     "QB",
+     5854,
+     27.2
+    ],
+    [
+     "Zay Flowers",
+     "WR",
+     4349,
+     26.2
+    ],
+    [
+     "Christian Watson",
+     "WR",
+     4170,
+     27.6
+    ]
+   ],
+   "injuries": [],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 2,
+     "from_owner": "Nicholas Kasik",
+     "value": 1688
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 2,
+     "from_owner": "Nicholas Kasik",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 2,
+     "from_owner": "Nicholas Kasik",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Jalen Nailor"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Alec Pierce"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "Aaron Jones Sr."
+     ],
+     "add_skill": [
+      "Aaron Jones Sr."
+     ],
+     "drop": [
+      "Kenny Gainwell"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "Matt Gay"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Jake Bates"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "JAX"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Quentin Johnston"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "MarShawn Lloyd"
+     ],
+     "add_skill": [
+      "MarShawn Lloyd"
+     ],
+     "drop": [
+      "AJ Barner"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "waiver",
+     "add": [
+      "Tanner McKee"
+     ],
+     "add_skill": [
+      "Tanner McKee"
+     ],
+     "drop": []
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "NYJ"
+     ],
+     "add_skill": [],
+     "drop": [
+      "JAX"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "trade",
+     "with": [
+      "Nick Cardillo"
+     ],
+     "got": [
+      "Trevor Lawrence"
+     ],
+     "gave": [
+      "Justin Herbert",
+      "2027 R1 (Nicholas's)",
+      "2028 R1 (Nicholas's)"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "waiver",
+     "add": [
+      "Mark Andrews"
+     ],
+     "add_skill": [
+      "Mark Andrews"
+     ],
+     "drop": [
+      "Jake Ferguson"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "trade",
+     "with": [
+      "Taylor Alvarado"
+     ],
+     "got": [
+      "Christian Watson"
+     ],
+     "gave": [
+      "Jameson Williams",
+      "2027 R3 (Nicholas's)"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "LAR"
+     ],
+     "add_skill": [],
+     "drop": [
+      "NYJ"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "Jacoby Brissett"
+     ],
+     "add_skill": [
+      "Jacoby Brissett"
+     ],
+     "drop": [
+      "Daniel Jones"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "Chris Godwin Jr."
+     ],
+     "add_skill": [
+      "Chris Godwin Jr."
+     ],
+     "drop": [
+      "Tanner McKee"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "waiver",
+     "add": [
+      "J.J. McCarthy"
+     ],
+     "add_skill": [
+      "J.J. McCarthy"
+     ],
+     "drop": [
+      "Jacoby Brissett"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Mike Gesicki"
+     ],
+     "add_skill": [
+      "Mike Gesicki"
+     ],
+     "drop": [
+      "Mark Andrews"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Eddy Pineiro"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Matt Gay"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "CHI"
+     ],
+     "add_skill": [],
+     "drop": [
+      "LAR"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "Tyjae Spears"
+     ],
+     "add_skill": [
+      "Tyjae Spears"
+     ],
+     "drop": [
+      "MarShawn Lloyd"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "waiver",
+     "add": [
+      "Dominic Zvada"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Eddy Pineiro"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "waiver",
+     "add": [
+      "NYG"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CHI"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [
+      "NYJ"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [
+      "Samaje Perine"
+     ],
+     "add_skill": [
+      "Samaje Perine"
+     ],
+     "drop": [
+      "NYG"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Michael Pittman Jr."
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "AJ Barner"
+     ],
+     "add_skill": [
+      "AJ Barner"
+     ],
+     "drop": [
+      "J.K. Dobbins"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "Drew Stevens"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Dominic Zvada"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": 0.602,
+   "proj_z": 0.578,
+   "winnow_z": 0.59,
+   "dynasty_z": -0.822,
+   "overall_z": -0.116,
+   "seed": 3,
+   "manager_id": "nicholas-kasik",
+   "winnow_rank": 4,
+   "dynasty_rank": 8,
+   "pf_rank": 2,
+   "proj_rank": 4,
+   "status": "Contender",
+   "blurb": "This is a win-now ranking: Win-Now #4 is propping up a Dynasty value that ranks only #8. The 15-9 record comes with the #2 points total and a 62-46 all-play mark; the rest-of-season projection ranks #4. Bijan Robinson, Joe Burrow and Trevor Lawrence lead the roster value; only 3 future picks left after trading some away holds down the dynasty side.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 7,
+   "prev_rank": 7,
+   "roster_id": 6,
+   "owner": "Nick Cardillo",
+   "team": "Coastal Elites",
+   "display_name": "nickyc1110",
+   "record": "6-18",
+   "w": 6,
+   "l": 18,
+   "ti": 0,
+   "pf": 1523.8499999999997,
+   "pa": 1758.8999999999999,
+   "max_pf": 1638.95,
+   "weekly": [
+    101.1,
+    100.05,
+    121.35,
+    162.8,
+    145.45,
+    133.6,
+    146.9,
+    134.6,
+    114.5,
+    120.35,
+    119.6,
+    123.55
+   ],
+   "ap_w": 33,
+   "ap_l": 75,
+   "win_pct": 0.25,
+   "allplay_pct": 0.3055555555555556,
+   "proj_next": 130.42000000000002,
+   "proj_ros": 250.47000000000003,
+   "proj_ros_ppg": 125.23500000000001,
+   "proj_lineup": [
+    [
+     "QB",
+     "Michael Penix Jr.",
+     17.2
+    ],
+    [
+     "RB",
+     "Zach Charbonnet",
+     14.6
+    ],
+    [
+     "RB",
+     "Travis Etienne Jr.",
+     10.8
+    ],
+    [
+     "WR",
+     "Luther Burden III",
+     15.5
+    ],
+    [
+     "WR",
+     "Carnell Tate",
+     14.3
+    ],
+    [
+     "TE",
+     "Harold Fannin Jr.",
+     11.2
+    ],
+    [
+     "K",
+     "Brandon Aubrey",
+     6.4
+    ],
+    [
+     "DEF",
+     "GB",
+     10.3
+    ],
+    [
+     "FLEX",
+     "George Pickens",
+     13.9
+    ],
+    [
+     "SUPER_FLEX",
+     "Baker Mayfield",
+     16.3
+    ]
+   ],
+   "player_value": 46520,
+   "pick_value": 21646,
+   "dynasty_value": 68166,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 24.8,
+   "top_assets": [
+    [
+     "Drake Maye",
+     "QB",
+     6009,
+     24.3
+    ],
+    [
+     "George Pickens",
+     "WR",
+     4513,
+     25.7
+    ],
+    [
+     "Tetairoa McMillan",
+     "WR",
+     4266,
+     23.7
+    ],
+    [
+     "Luther Burden III",
+     "WR",
+     4082,
+     23.0
+    ],
+    [
+     "Carnell Tate",
+     "WR",
+     3958,
+     21.9
+    ]
+   ],
+   "injuries": [
+    [
+     "Drake Maye",
+     "Out"
+    ]
+   ],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 2,
+     "from_owner": "Nicholas Kasik",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 6,
+     "from_owner": "Nick Cardillo",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 6,
+     "from_owner": "Nick Cardillo",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 6,
+     "from_owner": "Nick Cardillo",
+     "value": 1117
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 8,
+     "from_owner": "Mike Hemstreet",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 2,
+     "from_owner": "Nicholas Kasik",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 6,
+     "from_owner": "Nick Cardillo",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 8,
+     "from_owner": "Mike Hemstreet",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 6,
+     "from_owner": "Nick Cardillo",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 8,
+     "from_owner": "Mike Hemstreet",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 6,
+     "from_owner": "Nick Cardillo",
+     "value": 1023
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 8,
+     "from_owner": "Mike Hemstreet",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "Alec Pierce"
+     ],
+     "add_skill": [
+      "Alec Pierce"
+     ],
+     "drop": [
+      "Jalen McMillan"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "Dontayvion Wicks"
+     ],
+     "add_skill": [
+      "Dontayvion Wicks"
+     ],
+     "drop": [
+      "Kimani Vidal"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "AJ Dillon"
+     ],
+     "add_skill": [
+      "AJ Dillon"
+     ],
+     "drop": []
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "Jaylen Wright"
+     ],
+     "add_skill": [
+      "Jaylen Wright"
+     ],
+     "drop": [
+      "AJ Dillon"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Dontayvion Wicks"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Roschon Johnson"
+     ],
+     "add_skill": [
+      "Roschon Johnson"
+     ],
+     "drop": [
+      "Oronde Gadsden"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "Kimani Vidal"
+     ],
+     "add_skill": [
+      "Kimani Vidal"
+     ],
+     "drop": [
+      "Jaylen Wright"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "CAR"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Tre' Harris"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "trade",
+     "with": [
+      "Nicholas Kasik"
+     ],
+     "got": [
+      "Justin Herbert",
+      "2027 R1 (Nicholas's)",
+      "2028 R1 (Nicholas's)"
+     ],
+     "gave": [
+      "Trevor Lawrence"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "Rico Dowdle"
+     ],
+     "add_skill": [
+      "Rico Dowdle"
+     ],
+     "drop": [
+      "CAR"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "waiver",
+     "add": [
+      "JAX"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Roschon Johnson"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "trade",
+     "with": [
+      "Mike Hemstreet"
+     ],
+     "got": [
+      "Baker Mayfield",
+      "2027 R3 (Mike's)",
+      "2028 R1 (Mike's)",
+      "2028 R2 (Mike's)",
+      "2028 R3 (Mike's)",
+      "2029 R2 (Mike's)"
+     ],
+     "gave": [
+      "Justin Herbert"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [
+      "Michael Mayer"
+     ],
+     "add_skill": [
+      "Michael Mayer"
+     ],
+     "drop": [
+      "Kimani Vidal"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "GB"
+     ],
+     "add_skill": [],
+     "drop": [
+      "HOU"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": -1.425,
+   "proj_z": -1.102,
+   "winnow_z": -1.263,
+   "dynasty_z": 0.501,
+   "overall_z": -0.381,
+   "seed": 9,
+   "manager_id": "nick-cardillo",
+   "winnow_rank": 9,
+   "dynasty_rank": 5,
+   "pf_rank": 9,
+   "proj_rank": 9,
+   "status": "Rebuild",
+   "blurb": "The roster carries this ranking: Dynasty #5, built on Drake Maye, George Pickens and Tetairoa McMillan, outweighs a Win-Now rank of only #9. The 6-18 record comes with the #9 points total and a 33-75 all-play mark, so the record is earned; the rest-of-season projection ranks #9, near the bottom. It's one of the two youngest cores in the league by value; a stockpile of 12 future picks adds dynasty value. Drake Maye is out or on IR, which drags the projection.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 8,
+   "prev_rank": 8,
+   "roster_id": 3,
+   "owner": "Drew Hartman",
+   "team": "Jordan Belfort's Nuts",
+   "display_name": "DatUnc",
+   "record": "11-13",
+   "w": 11,
+   "l": 13,
+   "ti": 0,
+   "pf": 1711.35,
+   "pa": 1772.3500000000001,
+   "max_pf": 2065.4,
+   "weekly": [
+    123.4,
+    131.15,
+    98.25,
+    174.25,
+    212.55,
+    147.65,
+    123.8,
+    151.05,
+    115.3,
+    163.75,
+    147.2,
+    123.0
+   ],
+   "ap_w": 51,
+   "ap_l": 57,
+   "win_pct": 0.4583333333333333,
+   "allplay_pct": 0.4722222222222222,
+   "proj_next": 138.9,
+   "proj_ros": 277.68,
+   "proj_ros_ppg": 138.84,
+   "proj_lineup": [
+    [
+     "QB",
+     "Jayden Daniels",
+     21.3
+    ],
+    [
+     "RB",
+     "Chuba Hubbard",
+     15.4
+    ],
+    [
+     "RB",
+     "Chase Brown",
+     11.8
+    ],
+    [
+     "WR",
+     "Mike Evans",
+     15.6
+    ],
+    [
+     "WR",
+     "Jameson Williams",
+     13.7
+    ],
+    [
+     "TE",
+     "Isaiah Likely",
+     14.1
+    ],
+    [
+     "K",
+     "Cam Little",
+     6.3
+    ],
+    [
+     "DEF",
+     "BUF",
+     10.7
+    ],
+    [
+     "FLEX",
+     "DJ Moore",
+     12.9
+    ],
+    [
+     "SUPER_FLEX",
+     "Kirk Cousins",
+     17.1
+    ]
+   ],
+   "player_value": 45164,
+   "pick_value": 10740,
+   "dynasty_value": 55904,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 26.1,
+   "top_assets": [
+    [
+     "Jayden Daniels",
+     "QB",
+     5520,
+     26.0
+    ],
+    [
+     "Fernando Mendoza",
+     "QB",
+     4327,
+     23.2
+    ],
+    [
+     "Chuba Hubbard",
+     "RB",
+     4029,
+     27.5
+    ],
+    [
+     "Isaiah Likely",
+     "TE",
+     3498,
+     26.6
+    ],
+    [
+     "Rome Odunze",
+     "WR",
+     2953,
+     24.5
+    ]
+   ],
+   "injuries": [
+    [
+     "Antonio Williams",
+     "Doubtful"
+    ]
+   ],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 3,
+     "from_owner": "Drew Hartman",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 3,
+     "from_owner": "Drew Hartman",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 2,
+     "from": 8,
+     "from_owner": "Mike Hemstreet",
+     "value": 1688
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 3,
+     "from_owner": "Drew Hartman",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 3,
+     "from_owner": "Drew Hartman",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 3,
+     "from_owner": "Drew Hartman",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "BUF"
+     ],
+     "add_skill": [],
+     "drop": [
+      "WAS"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Ryan Nussdorfer"
+     ],
+     "got": [
+      "Nicholas Singleton",
+      "Denzel Boston"
+     ],
+     "gave": [
+      "Marvin Harrison Jr.",
+      "Dylan Sampson"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Taylor Alvarado"
+     ],
+     "got": [
+      "Fernando Mendoza",
+      "2027 R2 (Taylor's)"
+     ],
+     "gave": [
+      "Jaxson Dart"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Cole Payton"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Jalen Nailor"
+     ],
+     "add_skill": [
+      "Jalen Nailor"
+     ],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Brian Mulvihill"
+     ],
+     "got": [
+      "Tony Pollard",
+      "Rashid Shaheed"
+     ],
+     "gave": [
+      "Zavion Thomas"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Brian Mulvihill"
+     ],
+     "got": [
+      "2027 R2 (Brian's)"
+     ],
+     "gave": [
+      "Terry McLaurin"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "free_agent",
+     "add": [
+      "SF"
+     ],
+     "add_skill": [],
+     "drop": [
+      "BUF"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "free_agent",
+     "add": [
+      "Darnell Mooney"
+     ],
+     "add_skill": [
+      "Darnell Mooney"
+     ],
+     "drop": [
+      "Jalen Nailor"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "Adonai Mitchell"
+     ],
+     "add_skill": [
+      "Adonai Mitchell"
+     ],
+     "drop": [
+      "Darnell Mooney"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "Kirk Cousins"
+     ],
+     "add_skill": [
+      "Kirk Cousins"
+     ],
+     "drop": [
+      "Rashid Shaheed"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "Geno Smith"
+     ],
+     "add_skill": [
+      "Geno Smith"
+     ],
+     "drop": [
+      "Cam Ward"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "GB"
+     ],
+     "add_skill": [],
+     "drop": [
+      "SF"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "trade",
+     "with": [
+      "Mike Hemstreet"
+     ],
+     "got": [
+      "Derrick Henry",
+      "DJ Moore",
+      "2027 R2 (Mike's)"
+     ],
+     "gave": [
+      "Chuba Hubbard",
+      "James Cook III"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "trade",
+     "with": [
+      "Mike Hemstreet"
+     ],
+     "got": [
+      "Ollie Gordon II"
+     ],
+     "gave": [
+      "TreVeyon Henderson"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Keenan Allen"
+     ],
+     "add_skill": [
+      "Keenan Allen"
+     ],
+     "drop": [
+      "Adonai Mitchell"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "waiver",
+     "add": [
+      "Chase McLaughlin"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Keenan Allen"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "waiver",
+     "add": [
+      "SF"
+     ],
+     "add_skill": [],
+     "drop": [
+      "GB"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "SF"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Chase McLaughlin"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "trade",
+     "with": [
+      "Mike Hemstreet"
+     ],
+     "got": [
+      "Mike Evans",
+      "Chuba Hubbard",
+      "Chase Brown",
+      "2027 R1 (Mike's)",
+      "2029 R1 (Mike's)"
+     ],
+     "gave": [
+      "Tony Pollard",
+      "Puka Nacua"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [
+      "BUF"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 9,
+     "type": "trade",
+     "with": [
+      "Ryan Nussdorfer",
+      "Taylor Alvarado"
+     ],
+     "got": [
+      "Jameson Williams"
+     ],
+     "gave": [
+      "Derrick Henry",
+      "2027 R2 (Taylor's)",
+      "2027 R1 (Mike's)"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Geno Smith"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "DeMario Douglas"
+     ],
+     "add_skill": [
+      "DeMario Douglas"
+     ],
+     "drop": []
+    },
+    {
+     "week": 10,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "DeMario Douglas"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "trade",
+     "with": [
+      "Brian Mulvihill"
+     ],
+     "got": [
+      "Rome Odunze"
+     ],
+     "gave": [
+      "Sam LaPorta",
+      "2027 R2 (Brian's)",
+      "2028 R2 (Drew's)"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": -0.23,
+   "proj_z": 0.057,
+   "winnow_z": -0.086,
+   "dynasty_z": -1.087,
+   "overall_z": -0.587,
+   "seed": 8,
+   "manager_id": "drew-hartman",
+   "winnow_rank": 6,
+   "dynasty_rank": 9,
+   "pf_rank": 7,
+   "proj_rank": 5,
+   "status": "Middle",
+   "blurb": "This is a win-now ranking: Win-Now #6 is propping up a Dynasty value that ranks only #9. The 11-13 record comes with the #7 points total and a 51-57 all-play mark; the rest-of-season projection ranks #5. Jayden Daniels, Fernando Mendoza and Chuba Hubbard lead the roster value. Antonio Williams is out or on IR, which drags the projection; the Week 11 trade for Rome Odunze is already priced in.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 9,
+   "prev_rank": 10,
+   "roster_id": 8,
+   "owner": "Mike Hemstreet",
+   "team": "MagicSkolBussss",
+   "display_name": "MagicSkolBussss",
+   "record": "14-10",
+   "w": 14,
+   "l": 10,
+   "ti": 0,
+   "pf": 1808.4,
+   "pa": 1615.75,
+   "max_pf": 2051.45,
+   "weekly": [
+    157.05,
+    147.9,
+    151.55,
+    140.1,
+    145.75,
+    144.65,
+    112.4,
+    173.0,
+    131.35,
+    173.0,
+    129.65,
+    202.0
+   ],
+   "ap_w": 60,
+   "ap_l": 48,
+   "win_pct": 0.5833333333333334,
+   "allplay_pct": 0.5555555555555556,
+   "proj_next": 135.42,
+   "proj_ros": 273.27,
+   "proj_ros_ppg": 136.635,
+   "proj_lineup": [
+    [
+     "QB",
+     "Justin Herbert",
+     12.2
+    ],
+    [
+     "RB",
+     "Christian McCaffrey",
+     20.3
+    ],
+    [
+     "RB",
+     "James Cook III",
+     18.6
+    ],
+    [
+     "WR",
+     "DeVonta Smith",
+     15.5
+    ],
+    [
+     "WR",
+     "Stefon Diggs",
+     14.2
+    ],
+    [
+     "TE",
+     "Travis Kelce",
+     12.0
+    ],
+    [
+     "K",
+     "Ka'imi Fairbairn",
+     6.9
+    ],
+    [
+     "DEF",
+     "PHI",
+     8.3
+    ],
+    [
+     "FLEX",
+     "Tony Pollard",
+     14.7
+    ],
+    [
+     "SUPER_FLEX",
+     "Josh Jacobs",
+     12.8
+    ]
+   ],
+   "player_value": 50451,
+   "pick_value": 0,
+   "dynasty_value": 50451,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 29.2,
+   "top_assets": [
+    [
+     "Puka Nacua",
+     "WR",
+     6244,
+     25.5
+    ],
+    [
+     "James Cook III",
+     "RB",
+     5527,
+     27.2
+    ],
+    [
+     "Lamar Jackson",
+     "QB",
+     5083,
+     29.9
+    ],
+    [
+     "Christian McCaffrey",
+     "RB",
+     4768,
+     30.5
+    ],
+    [
+     "DeVonta Smith",
+     "WR",
+     3493,
+     28.0
+    ]
+   ],
+   "injuries": [
+    [
+     "Puka Nacua",
+     "IR"
+    ],
+    [
+     "Lamar Jackson",
+     "IR"
+    ],
+    [
+     "Jalen Hurts",
+     "IR"
+    ],
+    [
+     "A.J. Brown",
+     "IR"
+    ]
+   ],
+   "picks": [],
+   "moves": [
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "PIT"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Chig Okonkwo"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Stefon Diggs"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "Alec Pierce"
+     ],
+     "add_skill": [
+      "Alec Pierce"
+     ],
+     "drop": [
+      "Chris Godwin Jr."
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Chig Okonkwo"
+     ],
+     "add_skill": [
+      "Chig Okonkwo"
+     ],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Chig Okonkwo"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "T.J. Hockenson"
+     ],
+     "add_skill": [
+      "T.J. Hockenson"
+     ],
+     "drop": [
+      "Alec Pierce"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "T.J. Hockenson"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Tank Dell"
+     ],
+     "add_skill": [
+      "Tank Dell"
+     ],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Trey Smack"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Drew Stevens"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Eli Raridon"
+     ],
+     "add_skill": [
+      "Eli Raridon"
+     ],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "T.J. Hockenson"
+     ],
+     "add_skill": [
+      "T.J. Hockenson"
+     ],
+     "drop": []
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Jacob Maddox"
+     ],
+     "got": [
+      "DK Metcalf"
+     ],
+     "gave": [
+      "Malik Willis"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "Michael Mayer"
+     ],
+     "add_skill": [
+      "Michael Mayer"
+     ],
+     "drop": [
+      "T.J. Hockenson"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "free_agent",
+     "add": [
+      "T.J. Hockenson"
+     ],
+     "add_skill": [
+      "T.J. Hockenson"
+     ],
+     "drop": [
+      "Michael Mayer"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "Tre Tucker"
+     ],
+     "add_skill": [
+      "Tre Tucker"
+     ],
+     "drop": []
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "Chris Godwin Jr."
+     ],
+     "add_skill": [
+      "Chris Godwin Jr."
+     ],
+     "drop": [
+      "Tre Tucker"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Chris Godwin Jr."
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "Tre Tucker"
+     ],
+     "add_skill": [
+      "Tre Tucker"
+     ],
+     "drop": []
+    },
+    {
+     "week": 3,
+     "type": "waiver",
+     "add": [
+      "Ollie Gordon II"
+     ],
+     "add_skill": [
+      "Ollie Gordon II"
+     ],
+     "drop": [
+      "Tre Tucker"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Trey Smack"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "Tyler Huntley"
+     ],
+     "add_skill": [
+      "Tyler Huntley"
+     ],
+     "drop": [
+      "Rico Dowdle"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Tyler Huntley"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Roman Wilson"
+     ],
+     "add_skill": [
+      "Roman Wilson"
+     ],
+     "drop": []
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Jameis Winston"
+     ],
+     "add_skill": [
+      "Jameis Winston"
+     ],
+     "drop": [
+      "Roman Wilson"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Tyreek Hill"
+     ],
+     "add_skill": [
+      "Tyreek Hill"
+     ],
+     "drop": [
+      "Jameis Winston"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "CLE"
+     ],
+     "add_skill": [],
+     "drop": [
+      "LAR"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "Jason Myers"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Will Reichard"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "SF"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CLE"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "waiver",
+     "add": [
+      "Jameis Winston"
+     ],
+     "add_skill": [
+      "Jameis Winston"
+     ],
+     "drop": [
+      "Tyreek Hill"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "Chuba Hubbard",
+      "James Cook III"
+     ],
+     "gave": [
+      "Derrick Henry",
+      "DJ Moore",
+      "2027 R2 (Mike's)"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "TreVeyon Henderson"
+     ],
+     "gave": [
+      "Ollie Gordon II"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Jalon Daniels"
+     ],
+     "add_skill": [
+      "Jalon Daniels"
+     ],
+     "drop": [
+      "Tank Dell"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Jalon Daniels"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Drew Stevens"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Jalon Daniels"
+     ],
+     "add_skill": [
+      "Jalon Daniels"
+     ],
+     "drop": [
+      "Eli Raridon"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Jalon Daniels"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "Tyler Huntley"
+     ],
+     "add_skill": [
+      "Tyler Huntley"
+     ],
+     "drop": []
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Jameis Winston"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "PIT"
+     ],
+     "add_skill": [],
+     "drop": [
+      "SF"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "J.J. McCarthy"
+     ],
+     "add_skill": [
+      "J.J. McCarthy"
+     ],
+     "drop": [
+      "Tyler Huntley"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "Baker Mayfield"
+     ],
+     "add_skill": [
+      "Baker Mayfield"
+     ],
+     "drop": []
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "J.J. McCarthy"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "Tony Pollard",
+      "Puka Nacua"
+     ],
+     "gave": [
+      "Mike Evans",
+      "Chuba Hubbard",
+      "Chase Brown",
+      "2027 R1 (Mike's)",
+      "2029 R1 (Mike's)"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "waiver",
+     "add": [
+      "Stefon Diggs"
+     ],
+     "add_skill": [
+      "Stefon Diggs"
+     ],
+     "drop": []
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "CHI"
+     ],
+     "add_skill": [],
+     "drop": [
+      "PIT"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "trade",
+     "with": [
+      "Nick Cardillo"
+     ],
+     "got": [
+      "Justin Herbert"
+     ],
+     "gave": [
+      "Baker Mayfield",
+      "2027 R3 (Mike's)",
+      "2028 R1 (Mike's)",
+      "2028 R2 (Mike's)",
+      "2028 R3 (Mike's)",
+      "2029 R2 (Mike's)"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Carson Wentz"
+     ],
+     "add_skill": [
+      "Carson Wentz"
+     ],
+     "drop": [
+      "TreVeyon Henderson"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Joe Milton"
+     ],
+     "add_skill": [
+      "Joe Milton"
+     ],
+     "drop": []
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Ka'imi Fairbairn"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Jason Myers"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Daniel Jones"
+     ],
+     "add_skill": [
+      "Daniel Jones"
+     ],
+     "drop": [
+      "Joe Milton"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "IND"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CHI"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Deebo Samuel Sr."
+     ],
+     "add_skill": [
+      "Deebo Samuel Sr."
+     ],
+     "drop": [
+      "Kyler Murray"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "free_agent",
+     "add": [
+      "Jacoby Brissett"
+     ],
+     "add_skill": [
+      "Jacoby Brissett"
+     ],
+     "drop": [
+      "Carson Wentz"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "Geno Smith"
+     ],
+     "add_skill": [
+      "Geno Smith"
+     ],
+     "drop": [
+      "Daniel Jones"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "Drew Lock"
+     ],
+     "add_skill": [
+      "Drew Lock"
+     ],
+     "drop": [
+      "Deebo Samuel Sr."
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [
+      "DET"
+     ],
+     "add_skill": [],
+     "drop": [
+      "IND"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "waiver",
+     "add": [
+      "LAR"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Drew Lock"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [
+      "Brandon Aiyuk"
+     ],
+     "add_skill": [
+      "Brandon Aiyuk"
+     ],
+     "drop": [
+      "DET"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [
+      "Mac Jones"
+     ],
+     "add_skill": [
+      "Mac Jones"
+     ],
+     "drop": [
+      "Brandon Aiyuk"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "waiver",
+     "add": [
+      "PHI"
+     ],
+     "add_skill": [],
+     "drop": [
+      "LAR"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": 0.413,
+   "proj_z": -0.186,
+   "winnow_z": 0.114,
+   "dynasty_z": -1.793,
+   "overall_z": -0.84,
+   "seed": 4,
+   "manager_id": "mike-hemstreet",
+   "winnow_rank": 5,
+   "dynasty_rank": 10,
+   "pf_rank": 4,
+   "proj_rank": 6,
+   "status": "Middle",
+   "blurb": "This is a win-now ranking: Win-Now #5 is propping up a Dynasty value that ranks only #10. The 14-10 record comes with the #4 points total and a 60-48 all-play mark; the rest-of-season projection ranks #6. Puka Nacua, James Cook III and Lamar Jackson lead the roster value; it's one of the two oldest cores in the league by value; only 0 future picks left after trading some away holds down the dynasty side. Injuries are the story: Puka Nacua, Lamar Jackson and Jalen Hurts are all out or on IR, which drags the projection.",
+   "blurb_source": "auto"
+  },
+  {
+   "rank": 10,
+   "prev_rank": 9,
+   "roster_id": 7,
+   "owner": "Taylor Alvarado",
+   "team": "EastLansingNatureBoy",
+   "display_name": "EastLansingNatureBoy",
+   "record": "4-20",
+   "w": 4,
+   "l": 20,
+   "ti": 0,
+   "pf": 1495.3,
+   "pa": 1968.5499999999997,
+   "max_pf": 1847.3,
+   "weekly": [
+    232.5,
+    88.2,
+    137.7,
+    111.7,
+    158.55,
+    101.05,
+    102.3,
+    114.05,
+    107.85,
+    128.5,
+    131.0,
+    81.9
+   ],
+   "ap_w": 26,
+   "ap_l": 82,
+   "win_pct": 0.16666666666666666,
+   "allplay_pct": 0.24074074074074073,
+   "proj_next": 125.73,
+   "proj_ros": 252.27,
+   "proj_ros_ppg": 126.135,
+   "proj_lineup": [
+    [
+     "QB",
+     "Brock Purdy",
+     20.1
+    ],
+    [
+     "RB",
+     "Jonah Coleman",
+     18.9
+    ],
+    [
+     "RB",
+     "Saquon Barkley",
+     10.6
+    ],
+    [
+     "WR",
+     "Justin Jefferson",
+     17.4
+    ],
+    [
+     "WR",
+     "Jakobi Meyers",
+     11.0
+    ],
+    [
+     "TE",
+     "Kyle Pitts Sr.",
+     10.3
+    ],
+    [
+     "K",
+     "Chase McLaughlin",
+     6.9
+    ],
+    [
+     "DEF",
+     "WAS",
+     7.5
+    ],
+    [
+     "FLEX",
+     "Ladd McConkey",
+     10.9
+    ],
+    [
+     "SUPER_FLEX",
+     "Mason Rudolph",
+     12.2
+    ]
+   ],
+   "player_value": 47728,
+   "pick_value": 12882,
+   "dynasty_value": 60610,
+   "ktc_value": null,
+   "ktc_rank": null,
+   "value_age": 25.9,
+   "top_assets": [
+    [
+     "Brock Purdy",
+     "QB",
+     6155,
+     26.9
+    ],
+    [
+     "Justin Jefferson",
+     "WR",
+     5890,
+     27.5
+    ],
+    [
+     "Ashton Jeanty",
+     "RB",
+     5243,
+     23.0
+    ],
+    [
+     "Jonah Coleman",
+     "RB",
+     3973,
+     23.3
+    ],
+    [
+     "Jaxson Dart",
+     "QB",
+     3771,
+     23.6
+    ]
+   ],
+   "injuries": [
+    [
+     "Jaxson Dart",
+     "IR"
+    ],
+    [
+     "Omar Cooper Jr.",
+     "Out"
+    ],
+    [
+     "Michael Wilson",
+     "IR"
+    ]
+   ],
+   "picks": [
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 7,
+     "from_owner": "Taylor Alvarado",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 1,
+     "from": 8,
+     "from_owner": "Mike Hemstreet",
+     "value": 2932
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 2,
+     "from_owner": "Nicholas Kasik",
+     "value": 1117
+    },
+    {
+     "season": "2027",
+     "round": 3,
+     "from": 7,
+     "from_owner": "Taylor Alvarado",
+     "value": 1117
+    },
+    {
+     "season": "2028",
+     "round": 1,
+     "from": 7,
+     "from_owner": "Taylor Alvarado",
+     "value": 2292
+    },
+    {
+     "season": "2028",
+     "round": 2,
+     "from": 7,
+     "from_owner": "Taylor Alvarado",
+     "value": 1469
+    },
+    {
+     "season": "2028",
+     "round": 3,
+     "from": 7,
+     "from_owner": "Taylor Alvarado",
+     "value": 1023
+    }
+   ],
+   "moves": [
+    {
+     "week": 1,
+     "type": "free_agent",
+     "add": [
+      "JAX"
+     ],
+     "add_skill": [],
+     "drop": [
+      "NE"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "trade",
+     "with": [
+      "Drew Hartman"
+     ],
+     "got": [
+      "Jaxson Dart"
+     ],
+     "gave": [
+      "Fernando Mendoza",
+      "2027 R2 (Taylor's)"
+     ]
+    },
+    {
+     "week": 1,
+     "type": "waiver",
+     "add": [
+      "TB"
+     ],
+     "add_skill": [],
+     "drop": [
+      "JAX"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "Marcus Mariota"
+     ],
+     "add_skill": [
+      "Marcus Mariota"
+     ],
+     "drop": [
+      "Aaron Rodgers"
+     ]
+    },
+    {
+     "week": 2,
+     "type": "waiver",
+     "add": [
+      "NYG"
+     ],
+     "add_skill": [],
+     "drop": [
+      "TB"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "Spencer Shrader"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Ka'imi Fairbairn"
+     ]
+    },
+    {
+     "week": 3,
+     "type": "free_agent",
+     "add": [
+      "Johnny Mundt"
+     ],
+     "add_skill": [
+      "Johnny Mundt"
+     ],
+     "drop": []
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "Darren Waller"
+     ],
+     "add_skill": [
+      "Darren Waller"
+     ],
+     "drop": []
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "CLE"
+     ],
+     "add_skill": [],
+     "drop": [
+      "NYG"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "CHI"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CLE"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "free_agent",
+     "add": [
+      "Tyler Higbee"
+     ],
+     "add_skill": [
+      "Tyler Higbee"
+     ],
+     "drop": [
+      "Johnny Mundt"
+     ]
+    },
+    {
+     "week": 4,
+     "type": "waiver",
+     "add": [
+      "Aaron Rodgers"
+     ],
+     "add_skill": [
+      "Aaron Rodgers"
+     ],
+     "drop": [
+      "Marcus Mariota"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "WAS"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CHI"
+     ]
+    },
+    {
+     "week": 5,
+     "type": "free_agent",
+     "add": [
+      "Keon Coleman"
+     ],
+     "add_skill": [
+      "Keon Coleman"
+     ],
+     "drop": [
+      "Ted Hurst III"
+     ]
+    },
+    {
+     "week": 6,
+     "type": "free_agent",
+     "add": [
+      "IND"
+     ],
+     "add_skill": [],
+     "drop": [
+      "WAS"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [
+      "TEN"
+     ],
+     "add_skill": [],
+     "drop": [
+      "IND"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Darren Waller"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "trade",
+     "with": [
+      "Nicholas Kasik"
+     ],
+     "got": [
+      "Jameson Williams",
+      "2027 R3 (Nicholas's)"
+     ],
+     "gave": [
+      "Christian Watson"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "waiver",
+     "add": [
+      "CIN"
+     ],
+     "add_skill": [],
+     "drop": [
+      "TEN"
+     ]
+    },
+    {
+     "week": 7,
+     "type": "waiver",
+     "add": [
+      "Chase McLaughlin"
+     ],
+     "add_skill": [],
+     "drop": [
+      "Spencer Shrader"
+     ]
+    },
+    {
+     "week": 8,
+     "type": "free_agent",
+     "add": [],
+     "add_skill": [],
+     "drop": [
+      "Tyler Higbee"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "DET"
+     ],
+     "add_skill": [],
+     "drop": [
+      "CIN"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "free_agent",
+     "add": [
+      "Gardner Minshew II"
+     ],
+     "add_skill": [
+      "Gardner Minshew II"
+     ],
+     "drop": [
+      "Keon Coleman"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "trade",
+     "with": [
+      "Ryan Nussdorfer",
+      "Drew Hartman"
+     ],
+     "got": [
+      "Adonai Mitchell",
+      "2027 R1 (Mike's)"
+     ],
+     "gave": [
+      "Jameson Williams"
+     ]
+    },
+    {
+     "week": 9,
+     "type": "waiver",
+     "add": [
+      "Tank Dell"
+     ],
+     "add_skill": [
+      "Tank Dell"
+     ],
+     "drop": [
+      "Gardner Minshew II"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "free_agent",
+     "add": [
+      "Chris Boswell"
+     ],
+     "add_skill": [],
+     "drop": []
+    },
+    {
+     "week": 10,
+     "type": "free_agent",
+     "add": [
+      "BAL"
+     ],
+     "add_skill": [],
+     "drop": [
+      "DET"
+     ]
+    },
+    {
+     "week": 10,
+     "type": "waiver",
+     "add": [
+      "Mark Andrews"
+     ],
+     "add_skill": [
+      "Mark Andrews"
+     ],
+     "drop": [
+      "Chris Boswell"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "free_agent",
+     "add": [
+      "TB"
+     ],
+     "add_skill": [],
+     "drop": [
+      "BAL"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "waiver",
+     "add": [
+      "BAL"
+     ],
+     "add_skill": [],
+     "drop": [
+      "TB"
+     ]
+    },
+    {
+     "week": 11,
+     "type": "waiver",
+     "add": [
+      "WAS"
+     ],
+     "add_skill": [],
+     "drop": [
+      "BAL"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [
+      "Mason Rudolph"
+     ],
+     "add_skill": [
+      "Mason Rudolph"
+     ],
+     "drop": [
+      "Aaron Rodgers"
+     ]
+    },
+    {
+     "week": 12,
+     "type": "free_agent",
+     "add": [
+      "DJ Uiagalelei"
+     ],
+     "add_skill": [
+      "DJ Uiagalelei"
+     ],
+     "drop": [
+      "Tyler Allgeier"
+     ]
+    }
+   ],
+   "missing_value": [],
+   "actual_z": -1.795,
+   "proj_z": -1.162,
+   "winnow_z": -1.479,
+   "dynasty_z": -0.477,
+   "overall_z": -0.978,
+   "seed": 10,
+   "manager_id": "taylor-alvarado",
+   "winnow_rank": 10,
+   "dynasty_rank": 7,
+   "pf_rank": 10,
+   "proj_rank": 8,
+   "status": "Rebuild",
+   "blurb": "Dynasty #7, built on Brock Purdy, Justin Jefferson and Ashton Jeanty, is the only thing keeping this team out of the basement; Win-Now ranks #10. The 4-20 record comes with the #10 points total and a 26-82 all-play mark, so the record is earned; the rest-of-season projection ranks #8. 12 different defenses this season is the league high, and none of that is one of the inputs; Injuries are the story: Jaxson Dart, Omar Cooper Jr. and Michael Wilson are all out or on IR, which drags the projection.",
+   "blurb_source": "auto"
+  }
+ ]
+}
