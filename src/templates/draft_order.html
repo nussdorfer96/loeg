@@ -3,6 +3,19 @@
 <p class="lead">Nobody here gets a random draft slot. Every year the Commissioner makes the league compete for draft order. Below is each year's game and the first-round order it produced. The order comes straight from the ESPN and Sleeper draft data.</p>
 {% set ns_ = namespace(shown=[]) %}{% for d in L.draftOrder|reverse %}{% if d.competition and not d.competition.startswith('Commissioner to fill in') %}{% set ns_.shown = ns_.shown + [d] %}{% endif %}{% endfor %}{% set shown = ns_.shown %}
 <div class="season-nav">{% for d in shown %}<a href="#y{{ d.year }}">{{ d.year }}</a>{% endfor %}</div></section>
+<section class="card callout dor" id="rules">
+<div class="dor-head"><h2 class="dor-title">How the draft order works</h2> <span class="pill gold">Starting with the 2027 rookie draft</span></div>
+<p class="tagline dor-lead">Your season decides your group. The Off-season Challenge decides your spot in it.</p>
+<ul class="dor-bands">
+<li><span class="dor-pk">1–4</span><span class="dor-txt"><b>All non-playoff teams.</b> Finishing 7th or 10th puts you in the same group, so there's nothing to gain by losing.</span></li>
+<li><span class="dor-pk">5–8</span><span class="dor-txt"><b>The playoff group</b> (playoff teams that didn't reach the championship).</span></li>
+<li><span class="dor-pk">9–10</span><span class="dor-txt"><b>The championship pair.</b></span></li>
+</ul>
+<div class="dor-stakes">
+<div class="award"><span class="ic" aria-hidden="true">🚽</span><div><div class="t">The Toilet Bowl</div><div class="dor-d">The loser carries a 🚽 in their team name all next season until they get rid of the title.</div></div></div>
+<div class="award"><span class="ic" aria-hidden="true">🎲</span><div><div class="t">Losers bracket winner</div><div class="dor-d">Earns an advantage in the Off-season Challenge. <span class="dor-tag">#JeffProbst</span></div></div></div>
+</div>
+</section>
 {% for d in shown %}
 <article class="card dog" id="y{{ d.year }}">
 <div class="label">{{ d.year }} · {{ d.platform }} · {{ d.draftKind }} draft</div>
