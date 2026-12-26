@@ -35,6 +35,22 @@ def process(year=2026):
     S = league["settings"]
     done_weeks = S.get("last_scored_leg") or 0
     reg_end = S.get("playoff_week_start", 15) - 1
+    wb = load(os.path.join(D, "winners_bracket.json"), []) or []
+    lb = load(os.path.join(D, "losers_bracket.json"), []) or []
+    playoff_rounds = max((m.get("r") or 0 for m in wb), default=0)
+    bracket_info = {}
+    for m in wb:
+        if m.get("r") and m.get("t1") and m.get("t2"):
+            wk_m = reg_end + m["r"]
+            place = m.get("p")
+            if place in (None, 1):
+                bracket_info[(wk_m, frozenset((m["t1"], m["t2"])))] = ("playoff", "WINNERS_BRACKET", place == 1)
+            else:
+                bracket_info[(wk_m, frozenset((m["t1"], m["t2"])))] = ("consolation", "WINNERS_CONSOLATION_LADDER", False)
+    for m in lb:
+        if m.get("r") and m.get("t1") and m.get("t2"):
+            wk_m = reg_end + m["r"]
+            bracket_info[(wk_m, frozenset((m["t1"], m["t2"])))] = ("consolation", "LOSERS_CONSOLATION_LADDER", False)
 
     def pinfo(pid):
         p = P.get(pid, {})
@@ -88,10 +104,15 @@ def process(year=2026):
             if len(pair) != 2 or mid is None:
                 continue
             a, b = pair
-            kind = "regular" if wk <= reg_end else "playoff"
-            g = {"week": wk, "kind": kind, "tier": "NONE",
+            if wk <= reg_end:
+                kind, tier, is_final = "regular", "NONE", False
+            else:
+                kind, tier, is_final = bracket_info.get((wk, frozenset((a["roster_id"], b["roster_id"]))), ("playoff", "WINNERS_BRACKET", False))
+            g = {"week": wk, "kind": kind, "tier": tier,
                  "home": {"teamId": a["roster_id"], "manager": teams[a["roster_id"]]["manager"], "score": r2(a["points"])},
                  "away": {"teamId": b["roster_id"], "manager": teams[b["roster_id"]]["manager"], "score": r2(b["points"])}}
+            if is_final:
+                g["isFinal"] = True
             g["winner"] = "home" if a["points"] > b["points"] else "away" if b["points"] > a["points"] else "tie"
             games.append(g)
             if kind == "regular":
@@ -212,7 +233,7 @@ def process(year=2026):
     out = {
         "year": year, "platform": "Sleeper", "format": "dynasty", "leagueName": league["name"], "leagueId": league["league_id"],
         "status": league["status"], "completedWeeks": done_weeks, "regularSeasonWeeks": reg_end,
-        "playoffTeams": S.get("playoff_teams"), "medianGame": bool(S.get("league_average_match")),
+        "playoffRounds": playoff_rounds, "playoffTeams": S.get("playoff_teams"), "medianGame": bool(S.get("league_average_match")),
         "rosterPositions": league.get("roster_positions"), "scoringType": "PPR",
         "settings": {k: S.get(k) for k in ("taxi_slots", "reserve_slots", "trade_deadline", "waiver_type", "waiver_clear_days", "draft_rounds", "pick_trading", "playoff_week_start")},
         "teams": order, "games": games, "champion": None, "runnerUp": None,

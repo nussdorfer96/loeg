@@ -85,9 +85,14 @@ def finish(st, be, opt, has_proj, keep_order=False):
 def round_name(S, g):
     if g["kind"] == "regular": return "Regular season"
     if g["kind"] == "consolation": return "Consolation"
+    if g.get("isFinal"): return "Championship"
+    pr, reg_end = S.get("playoffRounds"), S.get("regularSeasonWeeks")
+    if pr and reg_end and g["week"] > reg_end:
+        rem = pr - (g["week"] - reg_end)
+        return "Championship" if rem == 0 else "Semifinal" if rem == 1 else "Quarterfinal" if rem == 2 else f"Playoff round {g['week'] - reg_end}"
     pw = sorted(set(x["week"] for x in S["games"] if x["kind"] == "playoff"))
     i = pw.index(g["week"]); n = len(pw)
-    return "Championship" if g.get("isFinal") or i == n - 1 else "Semifinal" if i == n - 2 else "Quarterfinal" if i == n - 3 else f"Playoff round {i + 1}"
+    return "Championship" if i == n - 1 else "Semifinal" if i == n - 2 else "Quarterfinal" if i == n - 3 else f"Playoff round {i + 1}"
 
 
 def build(seasons, lore_entries):

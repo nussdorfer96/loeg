@@ -220,7 +220,7 @@ def main():
             for o, q in pts.items():
                 if o != rid:
                     T["ap_w"] += p > q; T["ap_l"] += p < q; T["ap_t"] += p == q
-            if median_game:
+            if median_game and w <= reg_end:
                 T["w"] += p > med; T["l"] += p < med; T["ti"] += p == med
         for rid, p in pts.items():
             teams[rid].setdefault("results", {})[w] = {"pts": p, "median": med, "rank": sorted(pts.values(), reverse=True).index(p) + 1}
@@ -236,9 +236,10 @@ def main():
             a_, b_ = pair
             teams[a_]["results"][w]["opp"] = b_; teams[b_]["results"][w]["opp"] = a_
             teams[a_]["pa"] += pts[b_]; teams[b_]["pa"] += pts[a_]
-            if pts[a_] > pts[b_]: teams[a_]["w"] += 1; teams[b_]["l"] += 1
-            elif pts[a_] < pts[b_]: teams[b_]["w"] += 1; teams[a_]["l"] += 1
-            else: teams[a_]["ti"] += 1; teams[b_]["ti"] += 1
+            if w <= reg_end:
+                if pts[a_] > pts[b_]: teams[a_]["w"] += 1; teams[b_]["l"] += 1
+                elif pts[a_] < pts[b_]: teams[b_]["w"] += 1; teams[a_]["l"] += 1
+                else: teams[a_]["ti"] += 1; teams[b_]["ti"] += 1
     for r in rosters:
         T = teams[r["roster_id"]]; s = r["settings"]
         T["max_pf"] = s.get("ppts", 0) + s.get("ppts_decimal", 0) / 100
@@ -385,7 +386,10 @@ def main():
         t.update(actual_z=round(a1, 3), proj_z=round(p1, 3), winnow_z=round(w1, 3), dynasty_z=round(d1, 3), overall_z=round(o1, 3))
     for k, rk in (("winnow_z", "winnow_rank"), ("dynasty_z", "dynasty_rank"), ("overall_z", "rank"),
                   ("proj_ros", "proj_rank"), ("pf", "pf_rank"), ("ktc_value", "ktc_rank")):
-        if all(t.get(k) is not None for t in TT):
+        if rk == "proj_rank" and not have_proj:
+            for t in TT:
+                t[rk] = None
+        elif all(t.get(k) is not None for t in TT):
             for t, r_ in zip(TT, ranks([t[k] for t in TT])):
                 t[rk] = r_
     playoff = int(S.get("playoff_teams", 6))
@@ -542,7 +546,8 @@ def auto_blurb(t, teams, week, median_game):
     inj = t.get("injuries") or []
     if inj:
         lead = "Injuries are the story: " if len(inj) >= 3 else ""
-        tail.append(f"{lead}{_names([x[0] for x in inj[:3]])} {'are all' if len(inj) >= 3 else 'are' if len(inj) > 1 else 'is'} out or on IR, which drags the projection")
+        drag = ", which drags the projection" if pj else ""
+        tail.append(f"{lead}{_names([x[0] for x in inj[:3]])} {'are all' if len(inj) >= 3 else 'are' if len(inj) > 1 else 'is'} out or on IR{drag}")
     lw = week - 1
     tr = [m for m in t.get("moves") or [] if m["type"] == "trade" and m["week"] >= lw - 1]
     if tr:
